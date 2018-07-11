@@ -21,44 +21,6 @@ FileService is a Windows service written in Synergy .NET and as such requires th
 
 You should verify that these prerequisites are met BEFORE attempting to run the FileService installation.
 
-# Installation
-
-The easiest way to install file service on a Windows system is to download the installer from the GitHub repository and then execute it on the desired system or systems system.
-
-Because FileService runs as a Windows service, you must be logged into a user account that has administrative rights for the system in order to successfully run the installation.
-
-The installer makes the following changes to the system:
-
-1. Installs the FileService application code in C:\Program Files (x86)\Synergex\FileService
-2. Creates a start menu folder containing shortcuts to the documentation and uninstall.
-3. Registers a windows service named FileService and sets the service to start automatically when the system boots.
-4. Starts the service.
-
-# Configuration
-
-The service exposes the files in a single storage folder. By default that storage folder is
-
-    C:\Users\Public\Documents\FileService.
-
-You can change the location used by editing the configuration file and specifying an alternate location via the StorageFolder setting. The configuration file is:
-
-    C:\Program Files (x86)\Synergex\FileService\FileService.exe.config
-
-The HTTP port that the server listens on can also be altered by changing the value of the HttpListenerPort setting.
-
-```
-<FileService.Properties.Settings>
-    <setting name="StorageFolder" serializeAs="String">
-        <value>C:\some\other\folder</value>
-    </setting>
-    <setting name="HttpListenerPort" serializeAs="String">
-        <value>8080</value>
-    </setting>
-</FileService.Properties.Settings> 
-```
-
-If you make any changes to this file then you must stop and restart the service.
-
 # Starting and Stopping the Service
 
 The Windows service may be started and stopped in several ways:
