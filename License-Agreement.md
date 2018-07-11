@@ -1,5 +1,3 @@
-# License Agreement
-
 Copyright (c) 2016, Synergex International, Inc.
 All rights reserved.
 
