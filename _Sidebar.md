@@ -11,7 +11,7 @@
 * Building the Sample Environment
   * [On Windows](Building-the-Sample-Environment-on-Windows)
   * [On UNIX or Linux](Building-the-Sample-Environment-on-UNIX-or-Linux)
-  * On OpenVMS
+  * [On OpenVMS](Building-the-Sample-Environment-on-OpenVMS)
 * Running the Sample Programs
   * On Windows
   * On UNIX or Linux
