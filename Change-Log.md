@@ -4,7 +4,7 @@
 
 * We added a new replicator instruction CYCLE_LOG which when processed causes the replicator to close the current log file and open a new one. The name of the new log file is recorded as the last message in the current log file.
 
-* We modified the REPLICATOR_MENU program so that it has a new option to cycle the log file.
+* We modified the [replicator menu utility](../blob/master/SRC/REPLICATOR/ReplicatorMenu.dbl) so that it has a new option to cycle the log file.
 
 * We added a new [queue monitor utility](../blob/master/SRC/REPLICATOR/QueueMonitor.dbl) that reports the current replicator queue length every second.
 
