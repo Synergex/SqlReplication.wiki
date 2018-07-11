@@ -18,13 +18,13 @@
 
 * We addressed an issue when a bulk load operation was taking more than 60 seconds to process the BUILK INSERT statement. There was a default 60 second timeout on the execution of the SQL statement, which is inappropriate for large BULK INSERT operations. We suppressed the timeout for such operations.
 
-* We enhanced the replicator_menu program by adding some basic support for replicator instance names. We also added an option to view running replicator processes on Linux systems.
+* We enhanced the [replicator menu utility](../blob/master/SRC/REPLICATOR/ReplicatorMenu.dbl) by adding some basic support for replicator instance names. We also added an option to view running replicator processes on Linux systems.
 
 * We made several enhancements to the Linux replicator management scripts. 
 
 # May 17th 2018
 
-* We changed XCALL REPLICATE so that it adds shutdown requests to the beginning of the instruction queue instead of the end. This will mean that shutdown requests will be actioned as soon as possible, i.e. as soon as the replicator has completed its current task. Previously a shutdown request would bot be processed until all currently queued tasks had been completed.
+* We changed [XCALL REPLICATE](../blob/master/SRC/LIBRARY/Replicate.dbl) so that it adds shutdown requests to the beginning of the instruction queue instead of the end. This will mean that shutdown requests will be processed as soon as possible, i.e. as soon as the replicator has completed its current task. Previously a shutdown request would bot be processed until all currently queued tasks had been completed.
 
 * We fixed the Load and Bulk Load operations for multi-record-format (tagged) structures. These were inadvertently broken when we switched from the custom IO routines to regular IO statements. 
 
