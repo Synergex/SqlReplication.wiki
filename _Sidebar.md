@@ -10,7 +10,7 @@
   * [Configuring the Replicator Environment](Configuring-the-Replicator-Environment)
 * Building the Sample Environment
   * [On Windows](Building-the-Sample-Environment-on-Windows)
-  * On UNIX or Linux
+  * [On UNIX or Linux](Building-the-Sample-Environment-on-UNIX-or-Linux)
   * On OpenVMS
 * Running the Sample Programs
   * On Windows
