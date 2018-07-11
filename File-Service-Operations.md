@@ -3,11 +3,11 @@ The service supports the following operations:
 | Operation | HTTP Method | URI |
 | --------- | ----------- | --- |
 | [Ping](#ping-the-server) | GET | /FileService/ping |
-| List all files | GET | /FileService |
-| Check if a file exists | GET | /FileService/exists/filename.ext |
-| Download a text file | GET | /FileService/text/filename.ext |
-| Create a file | POST | /FileService/filename.ext |
-| Update a file | PUT | /FileService/filename.ext |
+| [List all files](#list-all-files) | GET | /FileService |
+| [Check if a file exists](#check-if-a-file-exists) | GET | /FileService/exists/filename.ext |
+| [Download a text file](#download-a-text-file) | GET | /FileService/text/filename.ext |
+| [Create a file](#create-a-file) | POST | /FileService/filename.ext |
+| [Update a file](#update-a-file) | PUT | /FileService/filename.ext |
 | [Delete a file](#delete-a-file) | DELETE | /FileService/filename.ext |
 
 # Response Data Formatting
