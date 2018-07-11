@@ -7,7 +7,9 @@ There are two ways to obtain the code for the environment:
 
 1. Ensure that you have GIT for Windows command line tools installed.
 2. Open a Windows command prompt and move to the folder where you would like to download the code (a new sub-folder will be created automatically when you clone the repository).
-3. Execute the following GIT command: `git clone https://github.com/SteveIves/SqlReplicationIoHooks.git`
+3. Execute the following GIT command:
+
+    `git clone https://github.com/SteveIves/SqlReplicationIoHooks.git`
 
 # Downloading the Code in a ZIP File
 
