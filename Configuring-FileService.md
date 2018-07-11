@@ -1,6 +1,6 @@
-The service exposes the files in a single storage folder. By default that storage folder is
+The service exposes the files in a single storage folder. By default that storage folder is:
 
-    C:\Users\Public\Documents\FileService.
+    C:\Users\Public\Documents\FileService
 
 You can change the location used by editing the configuration file and specifying an alternate location via the StorageFolder setting. The configuration file is:
 
@@ -19,4 +19,4 @@ The HTTP port that the server listens on can also be altered by changing the val
 </FileService.Properties.Settings> 
 ```
 
-If you make any changes to this file then you must stop and restart the service.
+If you make any changes to this file then you must [stop and restart the service](Starting-and-Stopping-FileService).
