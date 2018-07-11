@@ -3,7 +3,7 @@
   * [Change Log](Change-Log)
   * [Requirements](Requirements)
 * Getting Started
-  * Downloading the Code
+  * [Downloading the Code](Downloading-the-Code)
   * Setting up SQL Server
   * Setting up the Synergy OpenNET Server
   * Setting up the FileService Server
