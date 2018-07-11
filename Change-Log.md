@@ -6,6 +6,8 @@
 
 * We modified the REPLICATOR_MENU program so that it has a new option to cycle the log file.
 
+* We added a new queue monitor utility that reports the current replicator queue length every second.
+
 # July 9th 2018
 
 * We changed the sample environment to place SQL Server into "auto-commit" mode at all times except when executing the old-style table load mechanism (pre bulk load). By doing so we can avoid having to explicitly execute start transaction / end transaction statements, each of which is a network operation in client / server environments. If you wish to revert to the previous behavior then you can use the new replicator command line option -autocommit NO or alternatively set the environment variable REPLICATOR_AUTO_COMMIT=NO.
