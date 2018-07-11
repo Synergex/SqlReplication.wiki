@@ -22,3 +22,4 @@
   * [Configuration](Configuring-FileService)
   * [Starting and Stopping](Starting-and-Stopping-FileService)
   * [Operations](File-Service-Operations)
+  * [Change Log](FileService-Change-Log)
