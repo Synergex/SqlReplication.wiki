@@ -6,16 +6,16 @@ The service runs as a Windows Service and, by default, can be accessed at the fo
 
 The service supports the following operations:
 
-* Ping
-* List all files
-* Check if a file exists
-* Download a text file
-* Create a file
-* Create a file (chunked)
-* Update a file
-* Delete a file
+* [Ping](File-Service-Operations#ping-the-server)
+* [List all files](File-Service-Operations#list-all-files)
+* [Check if a file exists](File-Service-Operations#check-if-a-file-exists)
+* [Download a text file](File-Service-Operations#download-a-text-file)
+* [Create a file](File-Service-Operations#create-a-file)
+* [Create a file (chunked)](File-Service-Operations#create-a-file-chunked)
+* [Update a file](File-Service-Operations#update-a-file)
+* [Delete a file](File-Service-Operations#delete-a-file)
 
-# Synergy Licensing
+## Synergy Licensing
 
 FileService is a Windows service written in Synergy .NET and as such requires that Synergy/DE core components are installed and configured on the system, and requires the dedicated use of one Synergy/DE Windows runtime license (RUN10).
 
