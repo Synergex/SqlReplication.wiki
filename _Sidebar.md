@@ -16,3 +16,6 @@
   * [On Windows](Running-the-Sample-Environment-on-Windows)
   * On UNIX or Linux
   * On OpenVMS
+* FileService
+  * Introduction
+  * Operations
