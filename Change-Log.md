@@ -1,3 +1,11 @@
+# July 11th 2018
+
+* We changed the replicator so that the log file is not opened and closed each time an log message is written, because the performance impact was too high. This means that the log file will be locked while the replicator is running.
+
+* We added a new replicator instruction CYCLE_LOG which when processed causes the replicator to close the current log file and open a new one. The name of the new log file is recorded as the last message in the current log file.
+
+* We modified the REPLICATOR_MENU program so that it has a new option to cycle the log file.
+
 # July 9th 2018
 
 * We changed the sample environment to place SQL Server into "auto-commit" mode at all times except when executing the old-style table load mechanism (pre bulk load). By doing so we can avoid having to explicitly execute start transaction / end transaction statements, each of which is a network operation in client / server environments. If you wish to revert to the previous behavior then you can use the new replicator command line option -autocommit NO or alternatively set the environment variable REPLICATOR_AUTO_COMMIT=NO.
