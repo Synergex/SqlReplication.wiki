@@ -20,4 +20,5 @@
   * [Introduction](Introduction-to-FileService)
   * [Installation](Installing-FileService)
   * [Configuration](Configuring-FileService)
+  * [Starting and Stopping](Starting-and-Stopping-FileService)
   * [Operations](File-Service-Operations)
