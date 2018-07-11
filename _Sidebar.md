@@ -13,6 +13,6 @@
   * [On UNIX or Linux](Building-the-Sample-Environment-on-UNIX-or-Linux)
   * [On OpenVMS](Building-the-Sample-Environment-on-OpenVMS)
 * Running the Sample Programs
-  * On Windows
+  * [On Windows](Running-the-Sample-Environment-on-Windows)
   * On UNIX or Linux
   * On OpenVMS
