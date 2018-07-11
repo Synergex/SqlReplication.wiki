@@ -18,4 +18,5 @@
   * On OpenVMS
 * FileService
   * [Introduction](Introduction-to-FileService)
+  * [Installing FileService](Installing-FileService)
   * [Operations](File-Service-Operations)
