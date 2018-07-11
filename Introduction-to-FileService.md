@@ -20,16 +20,3 @@ The service supports the following operations:
 FileService is a Windows service written in Synergy .NET and as such requires that Synergy/DE core components are installed and configured on the system, and requires the dedicated use of one Synergy/DE Windows runtime license (RUN10).
 
 You should verify that these prerequisites are met BEFORE attempting to run the FileService installation.
-
-# Starting and Stopping the Service
-
-The Windows service may be started and stopped in several ways:
-
-1. From the Services tab in Task Manager.
-2. From the Services control panel (services.msc).
-3. From the command line
-
-```
-net stop FileService
-net start FileService
-```
