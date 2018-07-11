@@ -6,7 +6,7 @@
 
 * We modified the REPLICATOR_MENU program so that it has a new option to cycle the log file.
 
-* We added a new [queue monitor utility](../../SRC/REPLICATOR/QueueMonitor.dbl) that reports the current replicator queue length every second.
+* We added a new [queue monitor utility](../blob/master/SRC/REPLICATOR/QueueMonitor.dbl) that reports the current replicator queue length every second.
 
 # July 9th 2018
 
