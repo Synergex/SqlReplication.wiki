@@ -9,7 +9,7 @@
   * [Setting up the FileService Server](Setting-Up-the-FileService-Server)
   * [Configuring the Replicator Environment](Configuring-the-Replicator-Environment)
 * Building the Sample Environment
-  * On Windows
+  * [On Windows](Building-the-Sample-Environment-on-Windows)
   * On UNIX or Linux
   * On OpenVMS
 * Running the Sample Programs
