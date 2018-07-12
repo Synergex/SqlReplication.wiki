@@ -7,7 +7,7 @@ You will need administrative access to the SQL Server instance that you intend t
 
 To assist with these steps you will find an SQL script in a file named ConfigureDatabase.sql in the root folder of the development environment. You can execute this script via SQL Server Management Studio in order to perform the steps listed above. Unless you edit it to do something different, the script creates a login called SqlReplicationUser with the password set to SqlReplicationPassword, and creates a database named SqlReplication.
 
-# Setting the Database Connect String
+## Setting the Database Connect String
 
 The [Synergy SQL Connection API](https://www.synergex.com/docs/index.htm#sql/Title_sql.htm) used by the replicator to connect to and interact with the database uses a [connection string](https://www.synergex.com/docs/index.htm#sql/sqlChap2Buildingconnectstrings.htm) to identify the database server, database name and the database username and password. This connection string is stored in the environment variable `REPLICATOR_DATABASE`, or can be specified via the `database` command line option. The default connection string configured for my development environment is:
 
