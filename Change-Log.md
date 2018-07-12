@@ -1,4 +1,4 @@
-# July 11th 2018
+## July 11th 2018
 
 * We changed the replicator so that the log file is not opened and closed each time an log message is written, because the performance impact was too high. This means that the log file will be locked while the replicator is running.
 
@@ -8,13 +8,13 @@
 
 * We added a new [queue monitor utility](../blob/master/SRC/REPLICATOR/QueueMonitor.dbl) that reports the current replicator queue length every second.
 
-# July 9th 2018
+## July 9th 2018
 
 * We changed the sample environment to place SQL Server into "auto-commit" mode at all times except when executing the old-style table load mechanism (pre bulk load). By doing so we can avoid having to explicitly execute start transaction / end transaction statements, each of which is a network operation in client / server environments. If you wish to revert to the previous behavior then you can use the new replicator command line option -autocommit NO or alternatively set the environment variable [REPLICATOR_AUTO_COMMIT](Configuring-the-Replicator-Environment#replicator_auto_commit) to a value of NO.
 
 * We changed the transaction log file to use an auto-sequence key (I8) instead of the previous %datetime timestamp (A20) key. If you have an existing environment and are not able to implement the change at a time that your transaction queue file contains no records then you will need to perform a data conversion on the file (refer to the included sample program [ConvertQueueFile.dbl](../blob/master/SRC/REPLICATOR/ConvertQueueFile.dbl)). Please be aware that because of the use of an auto-sequence key the file now contains binary data in the first 8-bytes, so it is no longer possible to unload or reload the file using the ISLOAD utility, and if you need to unload or reload the file using the FCONVERT utility it is important that you use the "counted file" format when exporting the data. Unfortunately this change also means that it is no longer possible to inject shutdown commands at the head of the queue, so for the time being shutdown requests have reverted to being processed in sequence with any other outstanding instructions.
 
-# May 31st 2018
+## May 31st 2018
 
 * We addressed an issue when a bulk load operation was taking more than 60 seconds to process the BUILK INSERT statement. There was a default 60 second timeout on the execution of the SQL statement, which is inappropriate for large BULK INSERT operations. We suppressed the timeout for such operations.
 
@@ -22,23 +22,23 @@
 
 * We made several enhancements to the Linux replicator management scripts. 
 
-# May 17th 2018
+## May 17th 2018
 
 * We changed [XCALL REPLICATE](../blob/master/SRC/LIBRARY/Replicate.dbl) so that it adds shutdown requests to the beginning of the instruction queue instead of the end. This will mean that shutdown requests will be processed as soon as possible, i.e. as soon as the replicator has completed its current task. Previously a shutdown request would bot be processed until all currently queued tasks had been completed.
 
 * We fixed the Load and Bulk Load operations for multi-record-format (tagged) structures. These were inadvertently broken when we switched from the custom IO routines to regular IO statements. 
 
-# February 22nd 2018
+## February 22nd 2018
 
 * We changed the bulk load mechanism to now use a new feature in FileService called "chunked upload". This mechanism breaks down the upload of large files into multiple synchronous operations, in turn reducing the memory requirements and making is possible to upload very large files.
 
 * The REPLICATOR_REMOTE_EXPORT environment variable has been removed and replaced with two new environment variables REPLICATOR_FILESERVICE_HOST and REPLICATOR_FILESERVICE_PORT.
 
-# February 15th 2018
+## February 15th 2018
 
 * We have removed the previous bulk load mechanism that used xfServer to upload data to the database server for subsequent BULK INSERT and have replaced it with a better and more flexible solution. The environment now includes a Synergy .NET project named FileService which is the code for a Windows Service that can be installed on the Windows database server host. The Windows service in turn hosts a Web API 2 RESTful web service that allows the delimited data files that are used during bulk load operations to be uploaded to the server via an HTTP post. This capability can be supported from any Synergy environment, including OpenVMS systems. The bilk load code that replicator uses has been updated to use this new HTTP mechanism instead of using xfServer on the database server system. If you wish to use this new bulk load mechanism then you must have a Synergy runtime (RUN10) license available on the database server system, in addition to the SQL Connection API (SCSQ10) license that is also required.
 
-# January 19th 2018
+## January 19th 2018
 
 * We introduced a mechanism for relative files to be replicated in addition to ISAM files. The code generated for relative files will include a "RowNumber" column that is populated with the associated record number from the underlying relative file. This row number is then used to synchronize the data in the file and table.
 
