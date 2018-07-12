@@ -6,6 +6,7 @@
   * [Downloading the Code](Downloading-the-Code)
   * [Setting up the Environment](Setting-up-The-Environment)
   * [Setting up SQL Server](Setting-Up-SQL-Server)
+  * [Setting the Database Connect String](Setting-the-Database-Connect-String)
   * [Setting up the Synergy OpenNET Server](Setting-Up-the-Synergy-OpenNET-Server)
   * [Setting up the FileService Server](Setting-Up-the-FileService-Server)
   * [Configuring the Replicator Environment](Configuring-the-Replicator-Environment)
