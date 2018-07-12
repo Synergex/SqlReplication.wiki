@@ -8,6 +8,8 @@
 
 * We added a new [queue monitor utility](../blob/master/SRC/REPLICATOR/QueueMonitor.dbl) that reports the current replicator queue length every second.
 
+* If a replicated ISAM file does not have a unique primary key, the index associated with the first unique key will now be created as a clustered index in the database.
+
 ## July 9th 2018
 
 * We changed the sample environment to place SQL Server into "auto-commit" mode at all times except when executing the old-style table load mechanism (pre bulk load). By doing so we can avoid having to explicitly execute start transaction / end transaction statements, each of which is a network operation in client / server environments. If you wish to revert to the previous behavior then you can use the new replicator command line option -autocommit NO or alternatively set the environment variable [REPLICATOR_AUTO_COMMIT](Configuring-the-Replicator-Environment#replicator_auto_commit) to a value of NO.
