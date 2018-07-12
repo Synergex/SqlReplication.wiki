@@ -2,6 +2,8 @@
 
 * We fixed an issue that was preventing an error being reported if the replicator was unable to open its log file. If a terminal is attached then the problem will now be successfully reported on the terminal, if no terminal is attached the problem is reported in the system log.
 
+* We implemented a new "stop now" mechanism which will once again allow the replicator to be stopped as soon as it has finished processing the current transaction. The mechanism which allows a stop command to be scheduled as a regular queue item is still present.
+
 ## July 11th 2018
 
 * We changed the replicator so that the log file is not opened and closed each time an log message is written, because the performance impact was too high. This means that the log file will be locked while the replicator is running.
