@@ -10,7 +10,7 @@ The service supports the following operations:
 | [Update a file](#update-a-file) | PUT | /FileService/filename.ext |
 | [Delete a file](#delete-a-file) | DELETE | /FileService/filename.ext |
 
-# Response Data Formatting
+## Response Data Formatting
 
 For operations that return data, the format of that data is determined by the value of the HTTP request Accept header that you pass.
 
@@ -19,7 +19,7 @@ For operations that return data, the format of that data is determined by the va
 | JSON | application/json     |
 | XML  | application/xml      |
 
-# Ping the Server
+## Ping the Server
 
 This operation allows you to ping the server to verify that it is operating.
 
@@ -33,7 +33,7 @@ This operation allows you to ping the server to verify that it is operating.
     Response body:      A string containing the text "FileService Ping Response"
     HTTP result codes:  HTTP 200 (OK) response indicates a successful ping
 
-# List All Files
+## List All Files
 
 This operation allows you to retrieve a list of all of the files that currently exist in the servers storage folder.
 
@@ -49,7 +49,7 @@ This operation allows you to retrieve a list of all of the files that currently 
     Response body:      A string containing a JSON or XML array of the names of the files in the server folder.
     HTTP result codes:  HTTP 200 (OK) indicates a successful response
 
-# Check if a File Exists
+## Check if a File Exists
 
 This operation allows you to determine if a file with a specified name exists in the servers storage folder.
 
@@ -64,7 +64,7 @@ This operation allows you to determine if a file with a specified name exists in
     HTTP result codes:  HTTP 204 (no content) indicates that the file exists.
                         HTTP 404 (not found) indicates that the file does not exist.
 
-# Download a Text File
+## Download a Text File
 
 This operation allows you to download a copy of a named file from the servers storage folder.
 
@@ -81,7 +81,7 @@ This operation allows you to download a copy of a named file from the servers st
     HTTP result codes:  HTTP 200 (OK) that the file exists and its content was returned in the response body.
                         HTTP 404 (not found) indicates that the file does not exist.
 
-# Create a File
+## Create a File
 
 This operation allows you to create a new named file in the servers storage folder. If the file already exists the operation will fail.
 
@@ -101,7 +101,7 @@ This operation allows you to create a new named file in the servers storage fold
     HTTP result codes:  HTTP 201 (created) indicates that the file was created.
                         HTTP 403 (forbidden) indicates that the file already existed and was NOT updated.
 
-# Create a File (chunked)
+## Create a File (chunked)
 
 This operation allows you to create a new named file in the servers storage folder by uploading the file in several "chunks" which are appended together on the server to make a single file. This is useful when uploading very large files that would otherwise not be possible to process because of memory or network constraints.
 
@@ -111,7 +111,7 @@ A chunked upload takes place during a series of at least two web service calls.
 2. Optionally, any number of calls to continue the upload.
 3. A mandatory call to finish the chunked upload.
 
-## Starting a Chunked Upload
+### Starting a Chunked Upload
 
 This operation starts a new chunked upload. The first part of the files data is passed and is written to a new file on the server. If the file already exists then the operation will fail.
 
@@ -129,7 +129,7 @@ This operation starts a new chunked upload. The first part of the files data is 
     HTTP result codes:  HTTP 204 (no content) indicates that the first part of the file was created.
                         HTTP 403 (forbidden) indicates that the file already existed and was NOT updated.
 
-## Continuing a Chunked Upload
+### Continuing a Chunked Upload
 
 This operation continues a chunked upload. The next part of the files data is passed and is appended to the existing file on the server.
 
@@ -147,7 +147,7 @@ This operation continues a chunked upload. The next part of the files data is pa
     HTTP result codes:  HTTP 204 (no content) indicates that the data was appended to the file.
                         HTTP 400 (bad request) indicates that the file does not exist on the server.
 
-## Finishing a Chunked Upload
+### Finishing a Chunked Upload
 
 This operation finishes a chunked upload. The final part of the files data is passed and is appended to the existing file on the server.
 
@@ -167,7 +167,7 @@ This operation finishes a chunked upload. The final part of the files data is pa
     HTTP result codes:  HTTP 201 (created) indicates that the file was created.
                         HTTP 403 (forbidden) indicates that the file already existed and was NOT updated.
 
-# Update a File
+## Update a File
 
 This operation allows you to update an existing file in the servers storage folder. If the file already exists it will be overwritten.
 
@@ -183,7 +183,7 @@ This operation allows you to update an existing file in the servers storage fold
     Response body:      None
     HTTP result codes:  HTTP 200 (OK) indicates that the file was created or updated.
 
-# Delete a File
+## Delete a File
 
 This operation allows you to delete a file from the servers storage folder.
 
