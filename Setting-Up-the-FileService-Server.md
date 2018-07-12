@@ -8,7 +8,7 @@ If you do not install and use FileService, then bulk upload will not be availabl
 
 You can obtain the installer for the latest version of FileService from the GitHub repository. After downloading the installer, simply run it to install and start the service.
 
-# Default Behavior
+## Default Behavior
 
 By default FileService listens for messages on TCP/IP port 8080:
 
@@ -20,7 +20,7 @@ and manages files in a FileService folder below the public documents folder:
 
 Both of these options can be changed if necessary 
 
-# Configuring FileService
+## Configuring FileService
 
 If you wish to change the port number or directory used, you can do so by editing the applications configuration file:
 
@@ -74,7 +74,7 @@ The File Service service is starting.
 The File Service service was started successfully.
 ```
 
-# Verifying FileService Operation
+## Verifying FileService Operation
 
 You can verify that FileService is operational by using it's PING operation from a web browser. For example, from a browser on the SAME SYSTEM, use the following URL:
 
