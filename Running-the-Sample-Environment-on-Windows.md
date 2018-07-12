@@ -42,7 +42,7 @@ From now on, as you create, amend and delete employee records, those changes sho
 
 The replicator process would generally be run as a Windows service or detached process, and can be controlled by putting instructions into it's ISAM file. There are various options in the replicator menu to do this. For example, to stop the replicator, select the "S" option.
 
-# Running Replicator as a Windows Service
+## Running Replicator as a Windows Service
 
 The replicator can be registered and started as a Windows Service, via the dbssvc.exe service runtime. An example of doing so can be round in the batch file RegisterReplicatorService.bat, and an example of un-registering the service can be found in UnregisterReplicatorService.bat.
 
@@ -71,5 +71,5 @@ You must also ensure that the EXE logical name is specified in a way that it is 
 EXE=C:\path\to\replicator\exe
 ```
 
-# IMPORTANT NOTE
+## IMPORTANT NOTE
 Due to a bug (related to the maximum length of a windows command line) in the 10.3.3c and earlier versions of the dbssvc.exe runtime, if you wish to register replicator as a windows service in conjunction with using the command-line configuration options, you must be running Synergy 10.3.3c with the HotFix dated July 31st 2017 or later, or with a later version of Synergy/DE. You can obtain the required hot-fix from Synergex Support. As an alternative, use the environment variables method of configuring the service (in synergy.ini as shown above).
