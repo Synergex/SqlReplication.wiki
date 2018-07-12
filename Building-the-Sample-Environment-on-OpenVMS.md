@@ -1,8 +1,8 @@
-# Important Note
+## Important Note
 
 We recently discovered that in Synergy versions up to and including 10.3.3d, I/O Hooks support was not functional on OpenVMS if the I/O hooks code was located in a shared image library. In order to configure a replication environment on OpenVMS using this sample code it is necessary to be running Synergy 10.3.3d with the support hot-fix 37537 installed, or a later version. Contact Synergex Support to obtain the hot-fix if required.
 
-# Building on OpenVMS
+## Building on OpenVMS
 
 Refer to the various DCL command procedures in the VMS directory.
 
