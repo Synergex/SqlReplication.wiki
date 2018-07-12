@@ -54,16 +54,19 @@ As you can see, the default port number is already included and can simply be ed
   </applicationSettings>
 ```
 
-If you make any changes to the file you must restart the FileService server process. You can do this in one of three ways:
+If you make any changes to the file you must [restart the FileService server process](Starting-and-Stopping-FileService). You can do this in one of three ways:
 
 1. Using the Services tab in Task Manager.
 2. Using the Services management utility (services.msc)
 3. From an administrative command line, like this:
+
 ```
 net stop FileService
 net start FileService
 ```
+
 If you use the latter option, you should see output like this:
+
 ```
 C:\> net stop fileservice
 The File Service service is stopping.
@@ -76,8 +79,10 @@ The File Service service was started successfully.
 
 ## Verifying FileService Operation
 
-You can verify that FileService is operational by using it's PING operation from a web browser. For example, from a browser on the SAME SYSTEM, use the following URL:
+You can verify that [FileService](Introduction-to-FileService) is operational by using it's PING operation from a web browser. For example, from a browser on the SAME SYSTEM, use the following URL:
 
     http://localhost:8080/FileService/ping
 
-You should see a "FileService Ping Response" message in your browser.
+You should see a message like this in your browser:
+
+    FileService Ping Response
