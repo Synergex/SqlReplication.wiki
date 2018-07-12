@@ -6,7 +6,7 @@ In this scenario the Windows server will need permanent access to two Synergy li
 
 2. A Synergy runtime license (RUN10) to allow you to run the FileService server to support bulk uploads (more later).
 
-# Declaring the OpenNET protocol to Windows
+## Declaring the OpenNET protocol to Windows
 
 After installing Synergy, start a copy of notepad as administrator, then edit the following file:
 
@@ -18,7 +18,7 @@ Add the following line to the file:
 
 Close and save the file.
 
-# Registering and Starting the OpenNET Server
+## Registering and Starting the OpenNET Server
 
 You can register and start the Synergy OpenNET server as a Windows service by using the Synergy Configuration Program, which you can access from the windows control panel.
 
@@ -31,7 +31,7 @@ You can register and start the Synergy OpenNET server as a Windows service by us
 
 In the future the service will start automatically when Windows starts.
 
-# Verifying Access to the OpenNET Server
+## Verifying Access to the OpenNET Server
 
 It is a good idea to verify that you can access the OpenNET service from the system that you intend to run the replicator process from. You can do this using the VTXPING utility. The important thing is that you see the "alive and kicking" message. For example:
 
