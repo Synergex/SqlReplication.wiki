@@ -1,6 +1,6 @@
 The replicator process can be configured either via command line options or by setting environment variables. In all cases command line options override the equivalent environment variables.
 
-# Command Line Options
+## Command Line Options
 
 The following command line options can be used:
 
@@ -80,7 +80,7 @@ Log to the system log in addition to the log file.
 
 Enable verbose logging.
 
-# Environment Variables
+## Environment Variables
 
 The following environment variables can be set:
 
