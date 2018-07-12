@@ -1,20 +1,20 @@
-If you with to be able to perform "bulk load" operations when new tables are created, or need to be reloaded for some reason, then you will need to install the FileService server on the Windows SQL Server system.
+If you with to be able to perform "bulk load" operations when new tables are created, or need to be reloaded for some reason, then you will need to install the [FileService](Introduction-to-FileService) server on the Windows SQL Server system.
 
-FileService is a Windows service that hosts an ASP.NET Web API 2 RESTful web service. This web service can be used by the replicator process to transfer delimited text files containing the data for a table to the database server, from where they can be bulk loaded into the database very quickly.
+[FileService](Introduction-to-FileService) is a Windows service that hosts an ASP.NET Web API 2 RESTful web service. This web service can be used by the replicator process to transfer delimited text files containing the data for a table to the database server, from where they can be bulk loaded into the database very quickly.
 
-Running the FileService server requires permanent access to one Synergy runtime (RUN10) license.
+Running the [FileService](Introduction-to-FileService) server requires permanent access to one Synergy runtime (RUN10) license.
 
-If you do not install and use FileService, then bulk upload will not be available to you and the replicator will have to load tables row by row, which takes significantly longer.
+If you do not install and use [FileService](Introduction-to-FileService), then bulk upload will not be available to you and the replicator will have to load tables row by row, which takes significantly longer.
 
-You can obtain the installer for the latest version of FileService from the GitHub repository. After downloading the installer, simply run it to install and start the service.
+You can obtain the installer for the latest version of [FileService](Introduction-to-FileService) from the GitHub repository. After downloading the installer, simply run it to install and start the service.
 
 ## Default Behavior
 
-By default FileService listens for messages on TCP/IP port 8080:
+By default [FileService](Introduction-to-FileService) listens for messages on TCP/IP port 8080:
 
     http://<server>:8080/FileService
 
-and manages files in a FileService folder below the public documents folder:
+and manages files in a `FileService` folder below the public documents folder:
 
     C:\Users\Public\Documents\FileService
 
