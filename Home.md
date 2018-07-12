@@ -18,8 +18,8 @@ There are several advantages to taking this approach, including:
 
 Following the code in this example will result in you implementing data replication with very minimal change to your original Synergy application. In order to be successful with this type of project the major requirements are:
 
-* Each of the ISAM files that you wish to replicate to the database must have at least one unique key.
+* Each of the ISAM files that you wish to replicate must have at least one unique key.
 
-* In the rare situation where an ISAM file does not have a unique key then you will need to add one in order to replicate the data from that file.
+* In the rare situation where an ISAM file does not have a unique key, you will need to add one in order to replicate the data from that file.
 
 * You will need to add a single line of code each time you open for update any data file that is being replicated. Typically this change takes place in one or more external subroutines that are used to open channels.
