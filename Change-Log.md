@@ -1,6 +1,6 @@
 ## July 16th 2018
 
-* We implemented a third database commit mode called "Batch Commit" mode. Refer to [database commit modes](Database-Commit-Modes) for additional information.
+* We implemented a third database commit mode called "Batch Commit" mode, which is now the default behavior. Refer to [database commit modes](Database-Commit-Modes) for additional information.
 
 * We corrected an issue that could occur if any blank alpha primary key fields were encountered during insert tr update. Because the default behavior is to trim and null terminate alpha fields, this would cause a problem when this happened to primary key segments, because SQL Server does not allow null values in columns which are part of the primary key. Alpha primary key segments are no longer trimmed or null terminated.
 
