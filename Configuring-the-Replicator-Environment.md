@@ -4,9 +4,9 @@ The replicator process can be configured either via command line options or by s
 
 The following command line options can be used:
 
-### -autocommit <option>
+### -commitmode <option>
 
-Should SQL Server auto commit be enabled. Option values are YES or NO. The default is YES.
+How should changes be committed to the database. Possible values are AUTOMATIC, BATCH (default) or MANUAL. Refer to [database commit modes](Database-Commit-Modes) for additional information.
 
 ### -datadir <data_location>
 
@@ -84,9 +84,9 @@ Enable verbose logging.
 
 The following environment variables can be set:
 
-### REPLICATOR_AUTO_COMMIT
+### REPLICATOR_COMMIT_MODE
 
-Should SQL Server auto commit be enabled. Possible values are YES or NO. The default is YES.
+How should changes be committed to the database. Possible values are AUTOMATIC, BATCH (default) or MANUAL. Refer to [database commit modes](Database-Commit-Modes) for additional information.
 
 ### REPLICATOR_DATA
 
