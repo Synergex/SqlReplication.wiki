@@ -1,8 +1,10 @@
 The [Synergy SQL Connection API](https://www.synergex.com/docs/index.htm#sql/Title_sql.htm) used by the replicator to connect to and interact with the database uses a [connection string](https://www.synergex.com/docs/index.htm#sql/sqlChap2Buildingconnectstrings.htm) to identify the database server, database name and the database username and password. This connection string is stored in the environment variable `REPLICATOR_DATABASE`, or can be specified via the `database` command line option. The default connection string configured for my development environment is:
 
-    `net:SqlReplicationUser/SqlReplicationPassword/SqlReplication/SISQL2017///@1958:SISQL2017!VTX12_SQLNATIVE`
+    `VTX12_SQLNATIVE://SqlReplication/.///Trusted_connection=yes`
 
-You will need to be changed it to match your environment.
+This connect string specifies that a local default instance of SQL Server is used, the name of the database being SqlReplication, and that Windows authentication is used to connect to the database.
+
+You may need to change the connect string to match your database environment.
 
 * If you are running replicator from the supplied Visual Studio project you will find that the `REPLICATOR_DATABASE` environment variable is set via the "common properties" tab in the Visual Studio project properties; change the value and then restart Visual Studio.
 
