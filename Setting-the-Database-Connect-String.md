@@ -1,18 +1,20 @@
-The [Synergy SQL Connection API](https://www.synergex.com/docs/index.htm#sql/Title_sql.htm) used by the replicator to connect to and interact with the database uses a [connection string](https://www.synergex.com/docs/index.htm#sql/sqlChap2Buildingconnectstrings.htm) to identify the database server, database name and the database username and password. This connection string is stored in the environment variable `REPLICATOR_DATABASE`, or can be specified via the `database` command line option. The default connection string configured for my development environment is:
+The [Synergy SQL Connection API](https://www.synergex.com/docs/index.htm#sql/Title_sql.htm) used by the replicator to connect to and interact with the database uses a [connection string](https://www.synergex.com/docs/index.htm#sql/sqlChap2Buildingconnectstrings.htm) to identify the database server, database name and the database username and password. This connection string is stored in the environment variable `REPLICATOR_DATABASE`, or can be specified via the `database` command line option. The default connection that is configured in the development environment is:
 
     `VTX12_SQLNATIVE://SqlReplication/.///Trusted_connection=yes`
 
-This connect string specifies that a local default instance of SQL Server is used, the name of the database being SqlReplication, and that Windows authentication is used to connect to the database.
+This specifies a "DSN-less" connection to a local default instance of SQL Server, connecting to a database named SqlReplication, and authenticating via Windows authentication.
 
-You may need to change the connect string to match your database environment.
+If you are using a local default instance of SQL server then this connect string will work for you out of the box, as long as you create a database named SqlReplication.
+
+If the default connect string does not work for you then you will need to alter it:
 
 * If you are running replicator from the supplied Visual Studio project you will find that the `REPLICATOR_DATABASE` environment variable is set via the "common properties" tab in the Visual Studio project properties; change the value and then restart Visual Studio.
 
-* If you are running replicator from the supplied Workbench projects you will find that `REPLICATOR_DATABASE` environment variable is set in the project properties of both the application and replicator projects.
+* If you are running replicator from the supplied Workbench projects you will find that `REPLICATOR_DATABASE` environment variable is set in the project properties of the replicator project.
 
 * If you are running replicator as a Windows Service using the supplied batch file RegisterReplicatorService.bat you will find that the `database` command option is used.
 
-Here are a few examples of valid SQL Connection connect strings for use with SQL Server databases.
+Here are a few examples of common SQL Connection connect strings for use with SQL Server databases:
 
 | Database | Instance | Connect via | Authentication | Connect string |
 | -------- | -------- | ----------- | -------------- | -------------- |
