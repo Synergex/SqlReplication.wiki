@@ -1,6 +1,6 @@
 The [Synergy SQL Connection API](https://www.synergex.com/docs/index.htm#sql/Title_sql.htm) used by the replicator to connect to and interact with the database uses a [connection string](https://www.synergex.com/docs/index.htm#sql/sqlChap2Buildingconnectstrings.htm) to identify the database server, database name and the database username and password. This connection string is stored in the environment variable `REPLICATOR_DATABASE`, or can be specified via the `database` command line option. The default connection that is configured in the development environment is:
 
-    `VTX12_SQLNATIVE://SqlReplication/.///Trusted_connection=yes`
+    VTX12_SQLNATIVE://SqlReplication/.///Trusted_connection=yes
 
 This specifies a "DSN-less" connection to a local default instance of SQL Server, connecting to a database named SqlReplication, and authenticating via Windows authentication.
 

@@ -1,161 +1,25 @@
 The replicator process can be configured either via command line options or by setting environment variables. In all cases command line options override the equivalent environment variables.
 
-## Command Line Options
 
-The following command line options can be used:
+| Environment Variable                | Command Line Option         | Description |
+| ----------------------------------- | --------------------------- | ----------- |
+| REPLICATOR_COMMIT_MODE              | -commitmode <value>         | How are changes committed to the database. Possible values are AUTOMATIC, BATCH (default) or MANUAL. Refer to [database commit modes](Database-Commit-Modes) for additional information. |
+| REPLICATOR_DATA                     | -datadir <dir>              | The location of the replication instruction file (REPLICATOR.ISM) |
+| REPLICATOR_DATABASE                 | -database <connect_string>  | Connect string identifying the database to connect to. |
+| REPLICATOR_ERROR_EMAIL              | -erroremail <email_address> | Email address that start, error and stop messages should be sent TO. |
+| REPLICATOR_EXPORT_LOCAL             | -localexport <export_path>  | Location where bulk export files will be created locally. |
+| REPLICATOR_FILESERVICE_HOST         | -fileservicehost <host>     | DNS name or TCP/IP address of the database server where an instance of FileService is running to support bulk uploads. On OpenVMS if you use a TCP/IP address you must enclose it in quotes. |
+| REPLICATOR_FILESERVICE_PORT         | -fileserviceport <port>     | TCP/IP port number that FileService is listening on. If not specified the default port is 8080. |
+| REPLICATOR_INSTANCE                 | -instance <instance_name>   | Name of this replicator instance (optional). |
+| REPLICATOR_INTERVAL                 | -interval <sleep_seconds>   | How many seconds should the replicator sleep if it runs out of work? |
+| REPLICATOR_LOG_KEYS                 | -keyvalues                  | Should key values ve logged as transactions are processed? Set the environment variable to YES to enable. Avoid doing this in production environments as the performance overhead can be significant. |
+| REPLICATOR_LOG_BULK_LOAD_EXCEPTIONS | -loaderrors                 | Log failing records during a bulk load operation to a file. |
+| REPLICATOR_LOGDIR                   | -logdir <log_location>      | Location where the log file should be created. A full or relative path, or an environment variable followed by a colon. |
+| REPLICATOR_EMAIL_SENDER             | -mailfrom <email_address>   | Email address that replicator messages should be sent FROM. |
+| REPLICATOR_SMTP_SERVER              | -mailserver <smtp_server>   | DNS name or IP address of the SMTP mail server that will be used to send messages. |
+| REPLICATOR_MAX_COLS                 | -maxcolumns <max_columns>   | Maximum number of columns in a database table. Default is 254. |
+| REPLICATOR_MAX_CURSORS              | -maxcursors <max_cursors>   | Maximum number of database cursors. Allow 4 per table. Default is 128. |
+| REPLICATOR_ERROR_STOP               | -stoponerror                | Should replicator stop if it encounters an error? Set the environment variable to YES to enable. |
+| REPLICATOR_SYSTEM_LOG               | -syslog                     | Write log to the system log (SYN_REPORTEVENT) in addition to the replicator log. Set the environment variable to YES to enable. |
+| REPLICATOR_FULL_LOG                 | -verbose                    | Enable verbose logging. Set the environment variable to YES to enable. Avoid doing this in production environments as the performance overhead can be significant. |
 
-### -commitmode <option>
-
-How should changes be committed to the database. Possible values are AUTOMATIC, BATCH (default) or MANUAL. Refer to [database commit modes](Database-Commit-Modes) for additional information.
-
-### -datadir <data_location>
-
-The location of the replication instruction file (REPLICATOR.ISM)
-
-### -database <connect_string>
-
-SQL connection connect string identifying the database to connect to.
-
-### -erroremail <email_address>
-
-Email address that start, error and stop messages should be sent TO.
-
-### -fileservicehost <host>
-
-The DNS name or TCP/IP address of the database server where an instance of FileService is running to support bulk uploads.
-
-### -fileserviceport <port>
-
-The TCP/IP port number that FileService is listening on. If not specified the default port is 8080.
-
-### -localexport <export_path>
-
-The location where bulk export files will be created locally.
-
-### -instance <instance_name>
-
-The name of this replicator instance.
-
-### -interval <sleep_seconds>
-
-The number of seconds the replicator should sleep if it finds no instructions to process.
-
-### -keyvalues
-
-Record the key values being used to relate ISAM records to SQL rows.
-
-### -loaderrors
-
-Log failing records during a bulk load operation to a file.
-
-### -logdir <log_location>
-
-The location where the log file should be created. A full or relative path, or an environment variable followed by a colon.
-
-### -mailfrom <email_address>
-
-The email address that replicator messages should be sent FROM.
-
-### -mailserver <smtp_server>
-
-The DNS name or IP address of the SMTP mail server that will be used to send messages.
-
-### -maxcolumns <max_columns>
-
-The maximum number of columns in a database table. Default is 254.
-
-### -maxcursors <max_cursors>
-
-The maximum number of database cursors. Allow 4 per table. Default is 128.
-
-### -stoponerror
-
-Cause the replicator to stop if an error is encountered.
-
-### -syslog
-
-Log to the system log in addition to the log file.
-
-### -verbose
-
-Enable verbose logging.
-
-## Environment Variables
-
-The following environment variables can be set:
-
-### REPLICATOR_COMMIT_MODE
-
-How should changes be committed to the database. Possible values are AUTOMATIC, BATCH (default) or MANUAL. Refer to [database commit modes](Database-Commit-Modes) for additional information.
-
-### REPLICATOR_DATA
-
-The location of the replication instruction file (REPLICATOR.ISM)
-
-### REPLICATOR_DATABASE
-
-SQL connection database connection string identifying the SQL Server database to connect to.
-
-### REPLICATOR_ERROR_EMAIL
-
-The email address that start, error and stop messages should be sent TO.
-
-### REPLICATOR_EXPORT_LOCAL
-
-The location where bulk export files will be created locally.
-
-### REPLICATOR_FILESERVICE_HOST
-
-The DNS name or TCP/IP address of the database server where an instance of FileService is running to support bulk uploads. On OpenVMS if you use a TCP/IP address you must enclose it in quotes.
-
-### REPLICATOR_FILESERVICE_PORT
-
-The TCP/IP port number that FileService is listening on. If not specified the default port is 8080.
-
-### REPLICATOR_INSTANCE
-
-The name of this replicator instance.
-
-### REPLICATOR_INTERVAL
-
-The number of seconds the replicator should sleep if it finds no instructions to process.
-
-### REPLICATOR_LOG_KEYS
-
-Set to YES to cause the key values being used to relate ISAM records to SQL rows.
-
-### REPLICATOR_LOG_BULK_LOAD_EXCEPTIONS
-
-Set to YES to cause failing records during a bulk load operation to be logged to a file.
-
-### REPLICATOR_LOGDIR
-
-The location where the log file should be created. A full or relative path, or an environment variable followed by a colon.
-
-### REPLICATOR_EMAIL_SENDER
-
-The email address that replicator messages should be sent FROM.
-
-### REPLICATOR_SMTP_SERVER
-
-The DNS name or IP address of the SMTP mail server that will be used to send messages.
-
-### REPLICATOR_MAX_COLS
-
-The maximum number of columns in a database table. Default is 254.
-
-### REPLICATOR_MAX_CURSORS
-
-The maximum number of database cursors. Allow 4 per table. Default is 128.
-
-### REPLICATOR_ERROR_STOP
-
-Set to YES to cause the replicator to stop if an error is encountered.
-
-### REPLICATOR_SYSTEM_LOG
-
-Set to YES to log to the system log in addition to the log file.
-
-### REPLICATOR_FULL_LOG
-
-Set to YES to cause more verbose logging to be used.

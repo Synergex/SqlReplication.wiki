@@ -10,11 +10,11 @@ In this scenario the Windows server will need permanent access to two Synergy li
 
 After installing Synergy, start a copy of notepad as administrator, then edit the following file:
 
-    `C:\WINDOWS\SYSTEM32\drivers\etc\services`
+    C:\WINDOWS\SYSTEM32\drivers\etc\services
 
 Add the following line to the file:
 
-    `vtxnet   1958/tcp    #Synergy/DE OpenNET Server`
+    vtxnet   1958/tcp    #Synergy/DE OpenNET Server
 
 Close and save the file.
 
