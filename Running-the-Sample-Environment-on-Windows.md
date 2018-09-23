@@ -1,4 +1,4 @@
-In order to see the replication happening use SQL Server Management Studio to connect to the SqlReplicationIoHooks database and display the list of tables in the database - there aren't any at the moment. Run the replicator menu application by ensuring that replicator.vpj is the current project, opening the ReplicatorMenu source file, then selecting "Build > Execute" from the menu.
+In order to see the replication happening use SQL Server Management Studio to connect to the SqlReplication database and display the list of tables in the database - there aren't any at the moment. Run the replicator menu application by ensuring that replicator.vpj is the current project, opening the ReplicatorMenu source file, then selecting "Build > Execute" from the menu.
 
 Start the replicator process by selecting the "SR" option; you will see it start in a different window. You should see some messages, including:
 
@@ -54,7 +54,7 @@ net start SynergyReplicator
 net stop SynergyReplicator
 ```
 
-The connect string used in the example command assumes a SQL server database named SqlReplicationIoHooks running on the local system, and Windows Authentication is used to authenticate the user. The service that is registered by dbssvc will run under the context of the Local System account, so you must authorize that account to access the SQL Server database. To do this, use SQL Server Enterprise Manager:
+The connect string used in the example command assumes a SQL server database named SqlReplication running on the local system, and Windows Authentication is used to authenticate the user. The service that is registered by dbssvc will run under the context of the Local System account, so you must authorize that account to access the SQL Server database. To do this, use SQL Server Enterprise Manager:
 
 1. Go to Secutiry / Logins
 2. Right-click NT AUTHORITY\SYSTEM and select Properties

@@ -1,6 +1,6 @@
 ## Development Environment
 
-This sample includes both Workbench and Visual Studio based development environments. If you wish to use use Workbench, you should start by opening the workspace file `SQLReplicaitonIoHooks.vpw`. If you wish to use Visual Studio, you should start by opening the solution file `SqlReplicationIoHools.sln`. Both of these environments contain several projects, as follows:
+This sample includes both Workbench and Visual Studio based development environments. If you wish to use use Workbench, you should start by opening the workspace file `SQLReplicaiton.vpw`. If you wish to use Visual Studio, you should start by opening the solution file `SqlReplication.sln`. Both of these environments contain several projects, as follows:
 
 ## Library Project
 
@@ -16,7 +16,7 @@ Another of the utility programs is named EmployeeMaintenance and can be used to 
 
 ## Building the Code in Workbench
 
-* Start Workbench and open the workspace called SQLReplicaitonIoHooks.vpw via the "Project > Open Workspace..." menu option.
+* Start Workbench and open the workspace called SQLReplicaiton.vpw via the "Project > Open Workspace..." menu option.
 * Make sure you can see the "Projects" window. If it is not active then make it active, if it is not displayed then display it by selecting "View -> Toolbars" from the menu and checking the "Projects" option.
 * Right-click on the library.vpj project and select "Set Active Project"
 * From the main menu, select "Build > Build" to build the library project
@@ -25,5 +25,5 @@ Another of the utility programs is named EmployeeMaintenance and can be used to 
 
 ## Building the Code in Visual Studio
 
-* Start Visual Studio and open the solution called SQLReplicaitonIoHooks.sln. 
+* Start Visual Studio and open the solution called SQLReplicaiton.sln. 
 * From the Build menu, select "Rebuild Solution".
