@@ -4,9 +4,10 @@ The replicator process can be configured either via command line options or by s
 | Environment Variable                | Command Line Option         | Description |
 | ----------------------------------- | --------------------------- | ----------- |
 | REPLICATOR_COMMIT_MODE              | -commitmode <value>         | How are changes committed to the database. Possible values are AUTOMATIC, BATCH (default) or MANUAL. Refer to [database commit modes](Database-Commit-Modes) for additional information. |
+| REPLICATOR_BULKLOAD_TIMEOUT         | -bulkloadtimeout <seconds>  | Changes the timeout period for bulk load and indexing operations. The default value is 900 seconds. |
 | REPLICATOR_DATA                     | -datadir <dir>              | The location of the replication instruction file (REPLICATOR.ISM) |
 | REPLICATOR_DATABASE                 | -database <connect_string>  | Connect string identifying the database to connect to. |
-| REPLICATOR_DATABASE_TIMEOUT         | -timeout <seconds>          | Changes the timeout period for individual database operations. The default timeout for SQL Server is 60 seconds. |
+| REPLICATOR_DATABASE_TIMEOUT         | -timeout <seconds>          | Changes the timeout period for database operations except bulk load and indexing. The default value is 60 seconds. |
 | REPLICATOR_ERROR_EMAIL              | -erroremail <email_address> | Email address that start, error and stop messages should be sent TO. |
 | REPLICATOR_EXPORT_LOCAL             | -localexport <export_path>  | Location where bulk export files will be created locally. |
 | REPLICATOR_FILESERVICE_HOST         | -fileservicehost <host>     | DNS name or TCP/IP address of the database server where an instance of FileService is running to support bulk uploads. On OpenVMS if you use a TCP/IP address you must enclose it in quotes. |
