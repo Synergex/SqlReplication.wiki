@@ -1,3 +1,15 @@
+## December 24th 2018
+
+* We implemented the ability to use CodeGen structure aliasing to change the names of the tables created in the SQL database. This feature is enabled by removing the `rem` comment from the `set USE_STRUCTURE_ALIASES` line in `regen.bat` and replacing `%STRUCTURES%` with the list of alias table names that you wish to use. You should provide an alias name for each of the structures that you are generating code for, and be aware that using aliases changes the name of the source files that are generated. For example:
+
+```
+    set STRUCTURES=EMP DEPT
+
+    set USE_STRUCTURE_ALIASES=-a EMPLOYEE DEPARTMENT
+```
+
+* We implemented the ability to use CodeGen field aliasing based on field alternate names to alter the names of the columns created in database tables. This feature is enabled by removing the `rem` comment from the `set USE_ALTERNATE_FIELD_NAMES` line in `regen.bat`. Note that using this feature requires CodeGen V5.3.11 or later.
+
 ## July 16th 2018
 
 * We implemented a third database commit mode called "Batch Commit" mode, which is now the default behavior. Refer to [database commit modes](Database-Commit-Modes) for additional information.
