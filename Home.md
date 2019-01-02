@@ -2,7 +2,7 @@
 
 This environment contains an example of how to implement the replication of a Synergy applications SDMS or RMS data to a Microsoft SQL Server relational database, in near-to-real-time.
 
-The techniques demonstrated in this example are based in large part on code that is automatically generated using [CodeGen](https://github.com/SteveIves/CodeGen). It is therefore a requirement that the data structures and files that are to be replicated, including key definitions, are accurately described in a [Synergy repository](https://www.synergex.com/docs/index.htm#rps/Title_rps.htm).
+The techniques demonstrated in this example are based in large part on code that is automatically generated using [CodeGen](https://github.com/Synergex/CodeGen). It is therefore a requirement that the data structures and files that are to be replicated, including key definitions, are accurately described in a [Synergy repository](https://www.synergex.com/docs/index.htm#rps/Title_rps.htm).
 
 Once the bulk of the code that is required to achieve the replication of data has been generated, the underlying application is modified by the addition of an I/O hooks object to any channels that are opened for update to files that are to be replicated. If your application already uses one or more subroutines to open its data files then those subroutines will be the only places that you need to alter, and the required change will typically be the addition of just a few lines of code to those routines. Code in one of the I/O hooks classes will detect and record changes to the ISAM and relative files that are being replicated.
 
