@@ -1,3 +1,12 @@
+## January 11th 2019
+
+* We changed the names of the common variables used to preserve cursors. The previous names had a 12 character overhead and thus only allowed for structure names up to 18 characters before the name of the variable became too long. The new only has a 2 digit overhead and will work with structure names up to 28 characters, or longer if underscores are involved as they will be removed.
+
+## January 9th 2019
+
+* Fixed an issue with %IsNumeric when "-" characters are present in the value.
+* Added validation for zero dates and bad numeric values when exporting to delimited files for bulk load.
+
 ## December 24th 2018
 
 * We implemented the ability to use CodeGen structure aliasing to change the names of the tables created in the SQL database. This feature is enabled by removing the `rem` comment from the `set USE_STRUCTURE_ALIASES` line in `regen.bat` and replacing `%STRUCTURES%` with the list of alias table names that you wish to use. You should provide an alias name for each of the structures that you are generating code for, and be aware that using aliases changes the name of the source files that are generated. For example:
