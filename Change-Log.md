@@ -1,3 +1,12 @@
+## 2nd February 2019
+
+* We corrected an issue related to the exporting of time fields to delimited files used for bulk upload.
+* We altered the code that verifies date values when date fields are used in a primary key in the SQL table. Synergy allows dates to have a value of zero, indicating no date is defined. In SQL Server the equivalent is to set the date to a "null" value, but SQL server does not allow any primary key segment to contain a null value. We have altered the code to insert the SQL Server minimum date (1st January 1753) whenever a zero or invalid date value is detected in a field associated with the tables primary key.
+* We modified the code that exports a files data to a delimited file prior to bulk load to use a SELECT statement instead of a READS loop.
+* We renamed the JsonParser class to Json (in line with the Harmony Core project where the master copy of the code resides) and added a new JsonSerializer class that can be used to create JSON formatted data. This new class is not in use in the environment yet, but will become useful when planned future enhancements are made.
+* We removed the SEALED keyword from both I/O Hooks classes and changed various PRIVATE members to PROTECTED. This enables both classes to be inherited from in the case where multiple I/O hooks classes might be required.
+* We added a new mechanism to allow SQL Replication to be suppressed even though all of the code may be present in the environment. By setting the environment variable SQL_REPLICATION_DISABLED to a value of YES the I/O hooks classes will not write any instructions to the replication instruction file.
+
 ## January 11th 2019
 
 * We changed the names of the common variables used to preserve cursors. The previous names had a 12 character overhead and thus only allowed for structure names up to 18 characters before the name of the variable became too long. The new only has a 2 digit overhead and will work with structure names up to 28 characters, or longer if underscores are involved as they will be removed.
