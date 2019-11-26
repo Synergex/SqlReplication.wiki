@@ -11,6 +11,7 @@
   * [Setting up the Synergy OpenNET Server](Setting-Up-the-Synergy-OpenNET-Server)
   * [Setting up the FileService Server](Setting-Up-the-FileService-Server)
   * [Configuring the Replicator Environment](Configuring-the-Replicator-Environment)
+  * [Running Multiple Instances](Running-Multiple-Instances)
 * Building the Sample Environment
   * [On Windows](Building-the-Sample-Environment-on-Windows)
   * [On UNIX or Linux](Building-the-Sample-Environment-on-UNIX-or-Linux)
