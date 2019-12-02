@@ -1,4 +1,4 @@
-If there are fields in a replicated record that you do not wish to include as columns in the database then you can mark those fields to be excluded from processing by adding the special text **REPLICATOR_EXCLUDE** in the fields user-defined text or long description in the repository. Note that this special token is case sensitive, it must be declared exactly as shown, in upper case.
+If there are fields in a replicated record that you do not wish to include as columns in the database then you can mark those fields to be excluded from processing by adding the special text **REPLICATOR_EXCLUDE** in the fields user-defined text or long description in the repository, and then re-generating the code. Note that this special token is case sensitive, it must be declared exactly as shown, in upper case.
 
 There are several reasons to exclude fields from replication, including but not limited to:
 
