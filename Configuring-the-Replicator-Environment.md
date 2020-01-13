@@ -24,4 +24,6 @@ The replicator process can be configured either via command line options or by s
 | REPLICATOR_ERROR_STOP               | -stoponerror                | Should replicator stop if it encounters an error? Set the environment variable to YES to enable. |
 | REPLICATOR_SYSTEM_LOG               | -syslog                     | Write log to the system log (SYN_REPORTEVENT) in addition to the replicator log. Set the environment variable to YES to enable. |
 | REPLICATOR_FULL_LOG                 | -verbose                    | Enable verbose logging. Set the environment variable to YES to enable. Avoid doing this in production environments as the performance overhead can be significant. |
+| REPLICATOR_RECONNECT_ATTEMPTS       | -reconnectattempts <n>      | If a database connection fails how many times should replicator attempt to reconnect before giving up? The default value is 5 attempts. |
+| REPLICATOR_RECONNECT_DELAY          | -reconnectdelay <seconds>   |When attempting to reconnect to the database, how many seconds should replicator wait between attempts? The default value is 60 seconds. |
 
