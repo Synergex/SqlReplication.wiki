@@ -8,7 +8,7 @@ In recent weeks we have been working on making some improvements to our referenc
 
 * We have added the ability to [exclude certain fields](Excluding-Fields-From-Replication) in a record from being appearing in and being replicated to the associated SQL Server database table. It is important that fields associated with keys not be excluded, unless those keys are also excluded (see the next item). Generally the fewer fields/columns that are replicated the faster the replication will be.
 
-* We have added the  ability to exclude certain alternate keys from processing, so that matching database indexes will not be created in the associated database tables. Generally the fewer indexes that exist on a table the faster the replication will be.
+* We have added the  ability to [exclude certain keys](Excluding-Keys-from-Replication) from processing, so that matching database indexes will not be created in the associated database tables. Generally the fewer indexes that exist on a table the faster the replication will be.
 
 * We have added the ability for the replicator to detect some kinds of database failure, caused by network errors, or the database being shut down or otherwise unavailable, and allow it to gracefully disconnect, and then attempt to reconnect, with a configurable number of retries and retry interval. This should make the replicator processes more robust.
 
