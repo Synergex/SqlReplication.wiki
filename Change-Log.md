@@ -1,3 +1,18 @@
+## 16th January 2020
+
+* We corrected an issue that could occur if replicator encountered an unexpected error and was configured to use BATCH COMMIT mode. Is some circumstances, if there were uncommitted changes at the time on an error any uncommitted changes could be lost because the change records were deleted from the instruction queue one by one before the batch was committed. Now any instructions related to uncommitted changes remain in the queue file until the batch is committed, and are then all deleted. When the replicator is restarted it will then attempt to reply the changes to the database again. This should help prevent the database getting out of sync if there is a replicator failure.
+
+* If running on Synergy 11, turn on a new Synergy “SSQL_PERFORMANCE” option which should help with performance across the board.
+
+* We added the ability to “divvy up” the tables being replicated across multiple replicator processes, each with a unique “instance” name and queue file. The order of changes will not be maintained across different replicator processes.
+
+* We added the  ability to exclude (non-key) fields from database tables. The fewer fields / columns, the faster things will be.
+
+* We added the  ability to exclude certain alternate keys from processing so that matching database indexes are not created. The fewer indexes on the database the faster things will be.
+
+* We added the ability for the replicator to detect some kinds of database failure, caused by network errors, or the database being shut down or otherwise unavailable, and allow it to gracefully disconnect, and then attempt to reconnect, with a configurable number of retries and retry interval. This should make the replicator processes more robust.
+* A new ability to transform the data types of fields. The main use case I have tested is turning decimal fields into implied decimal fields (adding decimal places in the database data), but there may be other use cases also. Like turning Y/N fields into Boolean true/false fields, etc.
+
 ## 2nd February 2019
 
 * We corrected an issue related to the exporting of time fields to delimited files used for bulk upload.
