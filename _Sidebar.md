@@ -12,6 +12,7 @@
   * [Setting up the FileService Server](Setting-Up-the-FileService-Server)
   * [Configuring the Replicator Environment](Configuring-the-Replicator-Environment)
   * [Running Multiple Instances](Running-Multiple-Instances)
+  * [Changing Field Data Types](Changing-Field-Data-Types)
   * [Excluding Fields From Replication](Excluding-Fields-From-Replication)
   * [Excluding Keys from Replication](Excluding-Keys-from-Replication)
 * Building the Sample Environment
