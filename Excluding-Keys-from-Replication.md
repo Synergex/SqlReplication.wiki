@@ -23,3 +23,5 @@ Once you have created this file and saved it in your templates folder, add a new
 Where filename is the name of the JSON file.
 
 **IMPORTANT:** Remember that the replication environment uses the first unique key to synchronize data between your ISAM files and the SQL Server database tables. Don't exclude that key via this mechanism or replicator performance could deteriorate badly.
+
+**NOTE:** Using this feature requires CodeGen 5.4.8 or higher.
