@@ -4,9 +4,9 @@
 
 * If running on Synergy 11, turn on a new Synergy “SSQL_PERFORMANCE” option which should help with performance across the board.
 
-* We added the ability to “divvy up” the tables being replicated across multiple replicator processes, each with a unique “instance” name and queue file. The order of changes will not be maintained across different replicator processes.
+* We added the ability to divide up the replication of different files between multiple instances of the replicator program, each with a unique “instance” name and queue file. In this scenario THE ORDER THAT CHANGES ARE APPLIED TO THE DATABASE WILL NOT BE CONSISTENT ACROSS DIFFERENT REPLICATOR INSTANCES.
 
-* We added the  ability to exclude (non-key) fields from database tables. The fewer fields / columns, the faster things will be.
+* We added the  ability to exclude non-key fields from database tables. The fewer fields / columns, the faster things will be.
 
 * We added the  ability to exclude certain alternate keys from processing so that matching database indexes are not created. The fewer indexes on the database the faster things will be.
 
