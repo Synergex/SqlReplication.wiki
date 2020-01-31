@@ -1,3 +1,17 @@
+## 30th January 2020
+
+Following a customer visit this week we have made several enhancements to the environment.
+
+* We no longer code generated the GetReplicatedTables routine, because tables must now be assigned to a named replicator instance. This file must now me manually maintained as new tables are added to the environment.
+* We added a new library routine called GetInstances that returns a collection of the valid names of replicator instances. This file must be manually maintained as any additional instances are introduced.
+* We corrected a recently introduced issue in the IsDecimal validation routine.
+* We improved the capabilities and validation in the MakeTimeForCsv routine.
+* we connected an issue in the CycleLog routine.
+* We modified the bulk load mechanism to display more detailed status information when running attached to a terminal.
+* We modified the bulk load mechanism to not delete export and error files after the completion of an operation. This makes it much easier to debug bulk load operations. The files are still deleted before the next bulk load operation for the same table begins.
+* We added the ability to bulk load only the first 1000 records in any given table. This is useful for testing purposes.
+* We made several improvements to the ReplicatorMenu utility program.
+
 ## 16th January 2020
 
 In recent weeks we have been working on making some improvements to our reference implementation that demonstrates how to easily replicate Synergy data to a SQL Server database. Some of these changes were done in collaboration with a customer that uses the environment extensively, and we thank them for their input and support. Other changes have been on our road-map for some time, and we think you'll be excited about what has been achieved. Here's a summary of the changes:
