@@ -12,6 +12,11 @@ Following a customer visit this week we have made several enhancements to the en
 * We added the ability to bulk load only the first 1000 records in any given table. This is useful for testing purposes.
 * We made several improvements to the ReplicatorMenu utility program.
 
+The sample environment has also now been configured to require Synergy/DE V11. If for any reason you can't meet this requirement then you can revert to building for Synergy/DE V10 by:
+
+* Editing the project properties of the Visual Studio projects "library", "replicator" and "tools" and targeting 1 Synergy V10 runtime.
+* Editing the regen.bat batch file and commenting out the "set DBLV11=-define DBLV11" line towards the top of the file.
+
 ## 16th January 2020
 
 In recent weeks we have been working on making some improvements to our reference implementation that demonstrates how to easily replicate Synergy data to a SQL Server database. Some of these changes were done in collaboration with a customer that uses the environment extensively, and we thank them for their input and support. Other changes have been on our road-map for some time, and we think you'll be excited about what has been achieved. Here's a summary of the changes:
