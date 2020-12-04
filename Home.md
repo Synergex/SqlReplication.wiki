@@ -1,4 +1,4 @@
-# SQL Replication via Synergy DBL I O Hooks
+# SQL Replication via Synergy DBL I/O Hooks
 
 This environment contains an example of how to implement the replication of a Synergy applications SDMS or RMS data to a Microsoft SQL Server relational database, in near-to-real-time.
 
@@ -6,7 +6,7 @@ The techniques demonstrated in this example are based in large part on code that
 
 Once the bulk of the code that is required to achieve the replication of data has been generated, the underlying application is modified by the addition of an I/O hooks object to any channels that are opened for update to files that are to be replicated. If your application already uses one or more subroutines to open its data files then those subroutines will be the only places that you need to alter, and the required change will typically be the addition of just a few lines of code to those routines. Code in one of the I/O hooks classes will detect and record changes to the ISAM and relative files that are being replicated.
 
-Once this change information is being recorded, a single process called the "replicator" is used to replicate those changes to  corresponding tables in the relational database.
+Once this change information is being recorded, a single process called the "replicator" is used to replicate those changes to corresponding tables in the relational database.
 
 There are several advantages to taking this approach, including:
 
