@@ -1,3 +1,9 @@
+## 15th July 2023
+
+* We updated several of the command procedures used in the OpenVMS environment.
+* We removed the Workbench development environment.
+* We updated the format and content of some documentation.
+
 ## 4th December 2020
 
 * We implemented a new code generated routine for each ISAM structure that returns the key number of the first unique key. This allows us to avoid writing code to detect the key number of the first unique key at runtime, which requires that the replicator has a channel open to each data file being replicated.
