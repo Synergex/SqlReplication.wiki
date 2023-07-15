@@ -1,14 +1,14 @@
 ## Synergy Development Environment
 
-This example environment is currently developed using Synergy/DE V11.1.1 on a Windows system and should work on any higher version without modification. Our policy is to develop with and take advantage of the features of the latest and greatest development tools; there is no guarantee that the code will work with older development tools, however, the bulk of the code should be fairly compatible with older versions.
+This example environment is currently developed using Synergy/DE V11.1.1 on a Windows system and should work on any higher version without modification. Our policy is to develop with and take advantage of the features of the latest and greatest development tools; there is no guarantee that the code will work with older development tools; however, the bulk of the code should be fairly compatible with older versions.
 
-If you wish to develop in Visual Studio then you must have Visual Studio 2019 or later, and have the latest version of Synergy DBL Integration for Visual Studio installed.
+If you wish to develop on Windows, you must have Visual Studio 2022 or later and have the latest version of Synergy DBL Integration for Visual Studio installed.
 
-In addition to Windows, the software has also tested and implemented on Linux and OpenVMS systems.
+In addition to Windows, the software has also been tested and implemented on Linux and OpenVMS systems.
 
 ## Synergy License Requirements
 
-All aspects of the SQL Replication environment are built using Synergy/DE, therefore they are subject to normal Synergy/DE licensing requirements. These requirements vary slightly depending on the platform that your Synergy application is hosted by.
+All aspects of the SQL Replication environment are built using Synergy/DE, therefore, they are subject to normal Synergy/DE licensing requirements. These requirements vary slightly depending on the platform that your Synergy application is hosted by.
 
 ### License Requirements for a Windows Application Environment
 
@@ -46,4 +46,4 @@ Because of the dependency on CodeGen, the record layouts for the files that you 
 
 ## SQL Server Relational Database
 
-This environment was originally created using Microsoft SQL Server 2012, and has been tested with SQL Server 2014, 2016, 2017 and 2019. The code should also work with later versions of SQL Server, and possibly some earlier versions.
+This environment was originally created using Microsoft SQL Server 2012 and has been tested with SQL Server 2014, 2016, 2017, and 2019. The code should also work with later versions of SQL Server and possibly some earlier versions.
