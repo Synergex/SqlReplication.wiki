@@ -21,6 +21,7 @@ These settings allow you to enable and configure the use of the "bulk load" mech
 | Environment Variable                | Command Line Option           | Description |
 | ----------------------------------- | ----------------------------- | ----------- |
 | REPLICATOR_BULKLOAD_TIMEOUT         | -bulkloadtimeout \<seconds\>  | Changes the timeout period for bulk load and indexing operations. The default value is 900 seconds. |
+| REPLICATOR_BULKLOAD_BATCHSIZE       | -bulkloadbatchsize \<rows\>   | Sets the number of rows per batch for BULK INSERT statements. The default value is 0, which disables batch processing. |
 | REPLICATOR_EXPORT_LOCAL             | -localexport \<export_path\>  | Location where bulk export files will be created locally. |
 | REPLICATOR_FILESERVICE_HOST         | -fileservicehost \<host\>     | DNS name or TCP/IP address of the database server where an instance of FileService is running to support bulk uploads. On OpenVMS if you use a TCP/IP address you must enclose it in quotes. |
 | REPLICATOR_FILESERVICE_PORT         | -fileserviceport \<port\>     | TCP/IP port number that FileService is listening on. If not specified the default port is 8080. |
