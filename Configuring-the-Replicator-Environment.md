@@ -13,6 +13,7 @@ These settings allow you to configure the basic environment in which the replica
 | REPLICATOR_INSTANCE                 | -instance \<instance_name\>   | Name of this replicator instance (optional). |
 | REPLICATOR_INTERVAL                 | -interval \<sleep_seconds\>   | Sets the replicator sleep time in seconds (default 60). |
 | REPLICATOR_ERROR_STOP               | -stoponerror                  | Set to YES to stop the replicator if an error is encountered. |
+| REPLICATOR_DATA_COMPRESSION         | -datacompression              | Set to YES to enable page mode data compression for all tables and indexes |
 
 ## Bulk Load Settings
 
